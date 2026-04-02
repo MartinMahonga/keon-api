@@ -1,10 +1,10 @@
-name="YOUR PROJECT NAME"
-main="src/index.ts"
-compatibility_date="2022-11-07"
-node_compat=true
+name = "api"
+main = "src/index.ts"
+compatibility_date = "2022-11-07"
+compatibility_flags = ["nodejs_compat"]
 
 [[d1_databases]]
-binding="DB"
-database_name="YOUR DB NAME"
-database_id="YOUR DB ID"
-migrations_dir="drizzle"
+binding = "DB"
+database_name = "keon"
+database_id = "c98f67b7-3780-40a1-b56e-bd252b5e6c20"
+migrations_dir = "./src/db/migrations"

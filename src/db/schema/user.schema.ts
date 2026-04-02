@@ -6,4 +6,3 @@ export const usersTable = sqliteTable("users", {
   email: text('email').notNull().unique(),
   avatarUrl: text('avatar_url'),
 });
-

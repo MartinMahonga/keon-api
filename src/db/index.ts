@@ -1,11 +1,11 @@
-import { drizzle } from 'drizzle-orm/d1'
+import env from '../lib/env';
+import { drizzle } from 'drizzle-orm/libsql';
 
-export interface Env {
-  DB: D1Database
-}
-export default {
-  async fetch(request: Request, env: Env) {
-    const db = drizzle(env.DB)
-    return db
-  },
-};
+const db = drizzle({ 
+  connection: { 
+    url: env.TURSO_DATABASE_URL, 
+    authToken: env.TURSO_AUTH_TOKEN
+  }
+});
+
+export default db;
